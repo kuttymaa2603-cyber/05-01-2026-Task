@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Tasks 1–50</title>
+
+<style>
+body{font-family:Arial;padding:20px}
+section{border:1px solid #ccc;padding:15px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.flex{display:flex;gap:10px}
+.box{padding:20px;background:#ddd}
+img{width:100px}
+</style>
+</head>
+
+<body>
+
+<!-- 1 -->
+ <h1>Task 1</h1>
+<section>
+<h2 id="heading">Hello</h2>
+<button onclick="heading.textContent='Text Changed'">1. Change Heading</button>
+</section>
+
+<!-- 2 -->
+ <h1>Task 2</h1>
+<section>
+<input onfocus="msg2.textContent='Input Focused'">
+<p id="msg2"></p>
+</section>
+
+<!-- 3 -->
+ <h1>Task 3</h1>
+<section>
+<p id="p3">Background Color</p>
+<button onclick="p3.style.background='yellow'">3. Change BG</button>
+</section>
+
+<!-- 4 -->
+ <h1>Task 4</h1>
+<section>
+<p>Month: <span id="month"></span></p>
+</section>
+
+<!-- 5 -->
+ <h1>Task 5</h1>
+<section>
+<p id="p5">Resize Me</p>
+<button onclick="p5.style.fontSize='20px'">+</button>
+<button onclick="p5.style.fontSize='12px'">-</button>
+</section>
+
+<!-- 6 -->
+ <h1>Task 6</h1>
+<section>
+<p ondblclick="this.style.display='none'">6. Double Click Me</p>
+</section>
+
+<!-- 7 -->
+ <h1>Task 7</h1>
+<section>
+<input id="in7">
+<button onclick="in7.disabled=true">Disable</button>
+</section>
+
+<!-- 8 -->
+ <h1>Task 8</h1>
+<section>
+<p>Total Buttons: <span id="btnCount"></span></p>
+</section>
+
+<!-- 9 -->
+ <h1>Task 9</h1>
+<section>
+<p id="p9">Italic Text</p>
+<button onclick="p9.style.fontStyle='italic'">Italic</button>
+</section>
+
+<!-- 10 -->
+ <h1>Task 10</h1>
+<section>
+<form onsubmit="this.reset();return false;">
+<input><input>
+<button>Submit</button>
+</form>
+</section>
+
+<!-- 11 -->
+ <h1>Task 11</h1>
+<section>
+<div class="box" onmouseover="this.style.background='orange'">Hover Me</div>
+</section>
+
+<!-- 12 -->
+ <h1>Task 12</h1>
+<section>
+<input type="range" oninput="rval.textContent=this.value">
+<p>Value: <span id="rval">0</span></p>
+</section>
+
+<!-- 13 -->
+ <h1>Task 13</h1>
+<section>
+<p id="p13">Bold Text</p>
+<button onclick="p13.style.fontWeight='bold'">Bold</button>
+</section>
+
+<!-- 14 -->
+ <h1>Task 14</h1>
+<section>
+<button onclick="msg14.textContent='Button Clicked'">14. Click</button>
+<p id="msg14"></p>
+</section>
+
+<!-- 15 -->
+ <h1>Task 15</h1>
+<section>
+<input onblur="this.value=this.value.toUpperCase()">
+</section>
+
+<!-- 16 -->
+ <h1>Task 16</h1>
+<section>
+<input type="checkbox" onchange="msg16.textContent=this.checked?'':'Unchecked'">
+<p id="msg16"></p>
+</section>
+
+<!-- 17 -->
+ <h1>Task 17</h1>
+<section>
+<div id="hideDiv" class="box">Hide Me</div>
+<button onclick="hideDiv.style.display='none'">Hide</button>
+</section>
+
+<!-- 18 -->
+ <h1>Task 18</h1>
+<section>
+<p>Time: <span id="time"></span></p>
+</section>
+
+<!-- 19 -->
+ <h1>Task 19</h1>
+<section>
+<p id="p19">Strike Text</p>
+<button onclick="p19.style.textDecoration='line-through'">Strike</button>
+</section>
+
+<!-- 20 -->
+ <h1>Task 20</h1>
+<section>
+<img id="img" src="https://via.placeholder.com/100">
+<button onclick="img.style.display=img.style.display?'':'none'">Toggle Image</button>
+</section>
+
+<!-- 21 -->
+ <h1>Task 21</h1>
+<section>
+<ul style="color:green">
+<li>One</li><li>Two</li>
+</ul>
+</section>
+
+<!-- 22 -->
+ <h1>Task 22</h1>
+<section>
+<textarea oninput="len22.textContent=this.value.length"></textarea>
+<p>Length: <span id="len22">0</span></p>
+</section>
+
+<!-- 23 -->
+ <h1>Task 23</h1>
+<section>
+<button onclick="document.body.style.background='#f0f0f0'">Light BG</button>
+</section>
+
+<!-- 24 -->
+ <h1>Task 24</h1>
+<section>
+<input id="in24">
+<button onclick="alert(in24.value?'':'Input Empty')">Check</button>
+</section>
+
+<!-- 25 -->
+ <h1>Task 25</h1>
+<section onmouseup="alert('Mouse Released')">
+Release Mouse Here
+</section>
+
+<!-- 26 -->
+ <h1>Task 26</h1>
+<section>
+<input oninput="this.value=this.value.replace(/[^A-Z]/g,'')">
+</section>
+
+<!-- 27 -->
+ <h1>Task 27</h1>
+<section>
+<input disabled>
+<button onclick="document.querySelectorAll('input').forEach(i=>i.disabled=false)">Enable Inputs</button>
+</section>
+
+<!-- 28 -->
+ <h1>Task 28</h1>
+<section>
+<button onclick="document.querySelectorAll('p').forEach(p=>p.style.color='blue')">Style Paragraphs</button>
+</section>
+
+<!-- 29 -->
+ <h1>Task 29</h1>
+<section>
+<select id="sel"><option>A</option></select>
+<button onclick="sel.disabled=true">Disable</button>
+</section>
+
+<!-- 30 -->
+ <h1>Task 30</h1>
+<section>
+<input type="number" oninput="msg30.textContent=this.value<0?'Negative':''">
+<p id="msg30"></p>
+</section>
+
+<!-- 31 -->
+ <h1>Task 31</h1>
+<section>
+<button onclick="localStorage.theme='dark'">Save Theme</button>
+<p>Theme: <span id="theme"></span></p>
+</section>
+
+<!-- 32 -->
+ <h1>Task 32</h1>
+<section>
+<div id="box32" class="box">Change Me</div>
+<button onclick="box32.style.cssText='background:red;color:white;border-radius:10px'">Change</button>
+</section>
+
+<!-- 33 -->
+ <h1>Task 33</h1>
+<section>
+<p id="bottom"></p>
+</section>
+
+<!-- 34 -->
+ <h1>Task 34</h1>
+<section>
+<form onsubmit="out34.textContent=name34.value;return false">
+<input id="name34">
+<button>Submit</button>
+</form>
+<div id="out34"></div>
+</section>
+
+<!-- 35 -->
+ <h1>Task 35</h1>
+<section>
+<button onclick="this.textContent=this.textContent=='ON'?'OFF':'ON'">ON</button>
+</section>
+
+<!-- 36 -->
+ <h1>Task 36</h1>
+<section>
+<textarea maxlength="20" oninput="rem36.textContent=20-this.value.length"></textarea>
+<p>Remaining: <span id="rem36">20</span></p>
+</section>
+
+<!-- 37 -->
+ <h1>Task 37</h1>
+<section>
+<ul id="list37"></ul>
+<button onclick="list37.innerHTML+='<li>Item</li>'">Add Item</button>
+</section>
+
+<!-- 38 -->
+ <h1>Task 38</h1>
+<section>
+<p id="offline"></p>
+</section>
+
+<!-- 39 -->
+ <h1>Task 39</h1>
+<section>
+<ul id="list39"><li>A</li><li>B</li></ul>
+<button onclick="list39.lastElementChild.remove()">Remove Last</button>
+</section>
+
+<!-- 40 -->
+ <h1>Task 40</h1>
+<section class="grid">
+<div class="box">1</div><div class="box">2</div><div class="box">3</div>
+</section>
+
+<!-- 41 -->
+ <h1>Task 41</h1>
+<section>
+<div id="b41" class="box">Border</div>
+<button onclick="b41.style.border='3px dashed red'">Change Border</button>
+</section>
+
+<!-- 42 -->
+ <h1>Task 42</h1>
+<section>
+<input onpaste="alert('Text Pasted')">
+</section>
+
+<!-- 43 -->
+ <h1>Task 43</h1>
+<section>
+<form>
+<input><button type="reset">Reset</button>
+</form>
+</section>
+
+<!-- 44 -->
+ <h1>Task 44</h1>
+<section>
+<input id="sent" oninput="out44.textContent=sent.value.charAt(0).toUpperCase()+sent.value.slice(1)">
+<p id="out44"></p>
+</section>
+
+<!-- 45 -->
+ <h1>Task 45</h1>
+<section>
+<button onclick="this.disabled=true">Click Once</button>
+</section>
+
+<!-- 46 -->
+ <h1>Task 46</h1>
+<section>
+<input class="c46"><input class="c46">
+<p>Total Chars: <span id="sum46">0</span></p>
+</section>
+
+<!-- 47 -->
+ <h1>Task 47</h1>
+<section>
+<img src="https://via.placeholder.com/100">
+<button onclick="document.querySelectorAll('img').forEach(i=>i.style.display='none')">Hide Images</button>
+</section>
+
+<!-- 48 -->
+ <h1>Task 48</h1>
+<section>
+<p id="focusMsg"></p>
+</section>
+
+<!-- 49 -->
+ <h1>Task 49</h1>
+<section class="flex">
+<div class="box">Flex 1</div>
+<div class="box">Flex 2</div>
+</section>
+
+<!-- 50 -->
+ <h1>Task 50</h1>
+<section>
+<button onclick="document.title='New Title'">Change Title</button>
+</section>
+
+<script>
+/* JS */
+month.textContent=new Date().toLocaleString('default',{month:'long'});
+btnCount.textContent=document.querySelectorAll('button').length;
+setInterval(()=>time.textContent=new Date().toLocaleTimeString().slice(0,5),1000);
+theme.textContent=localStorage.theme||'none';
+onscroll=()=>bottom.textContent=(innerHeight+scrollY>=document.body.scrollHeight)?'Reached Bottom':'';
+onoffline=()=>offline.textContent='Offline';
+onfocus=()=>focusMsg.textContent='Window Focused';
+document.querySelectorAll('.c46').forEach(i=>i.oninput=()=>sum46.textContent=[...document.querySelectorAll('.c46')].reduce((a,b)=>a+b.value.length,0));
+</script>
+
+</body>
+</html>
